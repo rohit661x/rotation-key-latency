@@ -1,0 +1,444 @@
+[
+  {
+    "profile": 1,
+    "native_bootstrap_keys": 108,
+    "inventory_sha256": "57a237f95f274e86da96d0d58d2efb05a6800522dafed625037eca24e66c0965",
+    "mandatory_channel_indices": {
+      "-1024": 4097,
+      "1024": 126977
+    },
+    "mandatory_channel_shifts_missing": [],
+    "physical_spatial_candidates": 48,
+    "free_spatial_shifts": [
+      -31,
+      -30,
+      32,
+      16382,
+      16383
+    ],
+    "free_distances": {
+      "-33": 2,
+      "-32": 2,
+      "-31": 1,
+      "-1": 1,
+      "0": 0,
+      "1": 2,
+      "31": 2,
+      "32": 1,
+      "33": 3
+    },
+    "exhaustive_counts": [
+      {
+        "additional_keys": 0,
+        "inventories_tested": 1,
+        "inventories_reaching_all": 1
+      }
+    ],
+    "minimum_spatial_additions": 0,
+    "minimum_depth_at_minimum_additions": 3,
+    "minimum_full_map_size": 108,
+    "minimum_original_declaration_size": 108,
+    "winning_additions": [
+      []
+    ],
+    "witness_additions": [],
+    "witness": [
+      {
+        "source": 0,
+        "destination": -31,
+        "physical_shift": -31,
+        "key_index": 37509,
+        "depth": 1
+      },
+      {
+        "source": 0,
+        "destination": -1,
+        "physical_shift": 16383,
+        "key_index": 117965,
+        "depth": 1
+      },
+      {
+        "source": 0,
+        "destination": 32,
+        "physical_shift": 32,
+        "key_index": 61313,
+        "depth": 1
+      },
+      {
+        "source": -31,
+        "destination": -33,
+        "physical_shift": 16382,
+        "key_index": 23593,
+        "depth": 2
+      },
+      {
+        "source": -31,
+        "destination": -32,
+        "physical_shift": 16383,
+        "key_index": 117965,
+        "depth": 2
+      },
+      {
+        "source": -31,
+        "destination": 1,
+        "physical_shift": 32,
+        "key_index": 61313,
+        "depth": 2
+      },
+      {
+        "source": -1,
+        "destination": 31,
+        "physical_shift": 32,
+        "key_index": 61313,
+        "depth": 2
+      },
+      {
+        "source": 1,
+        "destination": 33,
+        "physical_shift": 32,
+        "key_index": 61313,
+        "depth": 3
+      }
+    ]
+  },
+  {
+    "profile": 2,
+    "native_bootstrap_keys": 102,
+    "inventory_sha256": "1fc996e275158dfa0def2f0d0eb160f13b59975076a124718d06d8f81107c51e",
+    "mandatory_channel_indices": {
+      "-1024": 4097,
+      "1024": 126977
+    },
+    "mandatory_channel_shifts_missing": [],
+    "physical_spatial_candidates": 48,
+    "free_spatial_shifts": [
+      -64,
+      -32,
+      -2,
+      -1,
+      64,
+      16320,
+      16352,
+      16382,
+      16383
+    ],
+    "free_distances": {
+      "-33": 2,
+      "-32": 1,
+      "-1": 1,
+      "0": 0,
+      "31": 3,
+      "32": 2
+    },
+    "exhaustive_counts": [
+      {
+        "additional_keys": 0,
+        "inventories_tested": 1,
+        "inventories_reaching_all": 0
+      },
+      {
+        "additional_keys": 1,
+        "inventories_tested": 39,
+        "inventories_reaching_all": 20
+      }
+    ],
+    "minimum_spatial_additions": 1,
+    "minimum_depth_at_minimum_additions": 2,
+    "minimum_full_map_size": 103,
+    "minimum_original_declaration_size": 103,
+    "winning_additions": [
+      [
+        -16383
+      ],
+      [
+        -16382
+      ],
+      [
+        -16351
+      ],
+      [
+        -16350
+      ],
+      [
+        -16319
+      ],
+      [
+        -16318
+      ],
+      [
+        -63
+      ],
+      [
+        -62
+      ],
+      [
+        -31
+      ],
+      [
+        -30
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        33
+      ],
+      [
+        34
+      ],
+      [
+        65
+      ],
+      [
+        66
+      ],
+      [
+        16321
+      ],
+      [
+        16322
+      ],
+      [
+        16353
+      ],
+      [
+        16354
+      ]
+    ],
+    "witness_additions": [
+      33
+    ],
+    "witness": [
+      {
+        "source": 0,
+        "destination": -32,
+        "physical_shift": -32,
+        "key_index": 86145,
+        "depth": 1
+      },
+      {
+        "source": 0,
+        "destination": -1,
+        "physical_shift": -1,
+        "key_index": 52429,
+        "depth": 1
+      },
+      {
+        "source": 0,
+        "destination": 33,
+        "physical_shift": 33,
+        "key_index": 44421,
+        "depth": 1
+      },
+      {
+        "source": -32,
+        "destination": -33,
+        "physical_shift": -1,
+        "key_index": 52429,
+        "depth": 2
+      },
+      {
+        "source": -32,
+        "destination": 1,
+        "physical_shift": 33,
+        "key_index": 44421,
+        "depth": 2
+      },
+      {
+        "source": -32,
+        "destination": 32,
+        "physical_shift": 64,
+        "key_index": 7937,
+        "depth": 2
+      },
+      {
+        "source": 33,
+        "destination": -31,
+        "physical_shift": -64,
+        "key_index": 57601,
+        "depth": 2
+      },
+      {
+        "source": 33,
+        "destination": 31,
+        "physical_shift": -2,
+        "key_index": 89129,
+        "depth": 2
+      }
+    ]
+  },
+  {
+    "profile": 3,
+    "native_bootstrap_keys": 85,
+    "inventory_sha256": "ea2ec40af5a319c79c86f3a803c7c1655434a5d1dd469827a89b43f4f17f070c",
+    "mandatory_channel_indices": {
+      "-1024": 4097,
+      "1024": 126977
+    },
+    "mandatory_channel_shifts_missing": [
+      1024
+    ],
+    "physical_spatial_candidates": 48,
+    "free_spatial_shifts": [
+      -64,
+      -32,
+      -2,
+      -1,
+      32,
+      16320,
+      16352,
+      16382,
+      16383
+    ],
+    "free_distances": {
+      "-33": 2,
+      "-32": 1,
+      "-1": 1,
+      "0": 0,
+      "31": 2,
+      "32": 1
+    },
+    "exhaustive_counts": [
+      {
+        "additional_keys": 0,
+        "inventories_tested": 1,
+        "inventories_reaching_all": 0
+      },
+      {
+        "additional_keys": 1,
+        "inventories_tested": 39,
+        "inventories_reaching_all": 20
+      }
+    ],
+    "minimum_spatial_additions": 1,
+    "minimum_depth_at_minimum_additions": 2,
+    "minimum_full_map_size": 87,
+    "minimum_original_declaration_size": 86,
+    "winning_additions": [
+      [
+        -16383
+      ],
+      [
+        -16382
+      ],
+      [
+        -16351
+      ],
+      [
+        -16350
+      ],
+      [
+        -16319
+      ],
+      [
+        -16318
+      ],
+      [
+        -63
+      ],
+      [
+        -62
+      ],
+      [
+        -31
+      ],
+      [
+        -30
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        33
+      ],
+      [
+        34
+      ],
+      [
+        65
+      ],
+      [
+        66
+      ],
+      [
+        16321
+      ],
+      [
+        16322
+      ],
+      [
+        16353
+      ],
+      [
+        16354
+      ]
+    ],
+    "witness_additions": [
+      1
+    ],
+    "witness": [
+      {
+        "source": 0,
+        "destination": -32,
+        "physical_shift": -32,
+        "key_index": 86145,
+        "depth": 1
+      },
+      {
+        "source": 0,
+        "destination": -1,
+        "physical_shift": -1,
+        "key_index": 52429,
+        "depth": 1
+      },
+      {
+        "source": 0,
+        "destination": 1,
+        "physical_shift": 1,
+        "key_index": 5,
+        "depth": 1
+      },
+      {
+        "source": 0,
+        "destination": 32,
+        "physical_shift": 32,
+        "key_index": 61313,
+        "depth": 1
+      },
+      {
+        "source": -32,
+        "destination": -33,
+        "physical_shift": -1,
+        "key_index": 52429,
+        "depth": 2
+      },
+      {
+        "source": -32,
+        "destination": -31,
+        "physical_shift": 1,
+        "key_index": 5,
+        "depth": 2
+      },
+      {
+        "source": -1,
+        "destination": 31,
+        "physical_shift": 32,
+        "key_index": 61313,
+        "depth": 2
+      },
+      {
+        "source": 1,
+        "destination": 33,
+        "physical_shift": 32,
+        "key_index": 61313,
+        "depth": 2
+      }
+    ]
+  }
+]

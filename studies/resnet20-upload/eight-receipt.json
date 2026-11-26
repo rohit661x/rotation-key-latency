@@ -1,0 +1,71 @@
+{
+  "policy": "eight",
+  "transport": "IPv4 loopback, 9 size-prefixed files, application stream",
+  "frames": [
+    {
+      "name": "crypto-context.txt",
+      "sender_bytes": 1974,
+      "receiver_bytes": 1974,
+      "sender_sha256": "558bacd863951b050ad963461ff63911bcee9698c56019a99218a6bd332874c7",
+      "receiver_sha256": "558bacd863951b050ad963461ff63911bcee9698c56019a99218a6bd332874c7"
+    },
+    {
+      "name": "public-key.txt",
+      "sender_bytes": 37755307,
+      "receiver_bytes": 37755307,
+      "sender_sha256": "48ebdeece4ce8fd28152d9b853b1df3d3d943e07cbd7623eebfa491950549891",
+      "receiver_sha256": "48ebdeece4ce8fd28152d9b853b1df3d3d943e07cbd7623eebfa491950549891"
+    },
+    {
+      "name": "mult-keys.txt",
+      "sender_bytes": 113257741,
+      "receiver_bytes": 113257741,
+      "sender_sha256": "4aeefc8ab0da3b33c7cd4ffa88934f33318d0fefb00dc4a9752ce45933c255f4",
+      "receiver_sha256": "4aeefc8ab0da3b33c7cd4ffa88934f33318d0fefb00dc4a9752ce45933c255f4"
+    },
+    {
+      "name": "rot_eight.bin",
+      "sender_bytes": 11665118829,
+      "receiver_bytes": 11665118829,
+      "sender_sha256": "01ccdea7f6c1afd8afda2978a5361fb31a376ad9ac2ef4b361dc64c946dfa356",
+      "receiver_sha256": "01ccdea7f6c1afd8afda2978a5361fb31a376ad9ac2ef4b361dc64c946dfa356"
+    },
+    {
+      "name": "rot_rotations-layer2-downsample.bin",
+      "sender_bytes": 792778989,
+      "receiver_bytes": 792778989,
+      "sender_sha256": "304137fb904dc74bf212f6f19e5bbc2a9de532686e37e5665813c833d3a9bf62",
+      "receiver_sha256": "304137fb904dc74bf212f6f19e5bbc2a9de532686e37e5665813c833d3a9bf62"
+    },
+    {
+      "name": "rot_rotations-layer2.bin",
+      "sender_bytes": 11665118829,
+      "receiver_bytes": 11665118829,
+      "sender_sha256": "255e5ff603bab149c83ccdaca3afb39102cd6d7b59c7b7336cd00366f8c34cef",
+      "receiver_sha256": "255e5ff603bab149c83ccdaca3afb39102cd6d7b59c7b7336cd00366f8c34cef"
+    },
+    {
+      "name": "rot_rotations-layer3-downsample.bin",
+      "sender_bytes": 792778989,
+      "receiver_bytes": 792778989,
+      "sender_sha256": "69343bd0d8087d5fcf73abcfb69a5da9f4948b3ad2fbf98746aac1af4f4d33f5",
+      "receiver_sha256": "69343bd0d8087d5fcf73abcfb69a5da9f4948b3ad2fbf98746aac1af4f4d33f5"
+    },
+    {
+      "name": "rot_rotations-layer3.bin",
+      "sender_bytes": 7134977229,
+      "receiver_bytes": 7134977229,
+      "sender_sha256": "0366d58687f6b5d35a9ffebdd992a69c5f2b9605181ee7bb40dd3cfcaa2439f2",
+      "receiver_sha256": "0366d58687f6b5d35a9ffebdd992a69c5f2b9605181ee7bb40dd3cfcaa2439f2"
+    },
+    {
+      "name": "rot_rotations-finallayer.bin",
+      "sender_bytes": 1472300229,
+      "receiver_bytes": 1472300229,
+      "sender_sha256": "b7fc537790afafe9899c9451c4bcc012da648d8ae123a5da7e4f202e6b2b84a1",
+      "receiver_sha256": "b7fc537790afafe9899c9451c4bcc012da648d8ae123a5da7e4f202e6b2b84a1"
+    }
+  ],
+  "rotation_map_payload_bytes": 33523073094,
+  "client_stream_bytes": 33674088188
+}

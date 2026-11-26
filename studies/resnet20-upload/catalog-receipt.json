@@ -1,0 +1,36 @@
+{
+  "policy": "catalog",
+  "transport": "IPv4 loopback, 4 size-prefixed files, application stream",
+  "frames": [
+    {
+      "name": "crypto-context.txt",
+      "sender_bytes": 1974,
+      "receiver_bytes": 1974,
+      "sender_sha256": "558bacd863951b050ad963461ff63911bcee9698c56019a99218a6bd332874c7",
+      "receiver_sha256": "558bacd863951b050ad963461ff63911bcee9698c56019a99218a6bd332874c7"
+    },
+    {
+      "name": "public-key.txt",
+      "sender_bytes": 37755307,
+      "receiver_bytes": 37755307,
+      "sender_sha256": "48ebdeece4ce8fd28152d9b853b1df3d3d943e07cbd7623eebfa491950549891",
+      "receiver_sha256": "48ebdeece4ce8fd28152d9b853b1df3d3d943e07cbd7623eebfa491950549891"
+    },
+    {
+      "name": "mult-keys.txt",
+      "sender_bytes": 113257741,
+      "receiver_bytes": 113257741,
+      "sender_sha256": "4aeefc8ab0da3b33c7cd4ffa88934f33318d0fefb00dc4a9752ce45933c255f4",
+      "receiver_sha256": "4aeefc8ab0da3b33c7cd4ffa88934f33318d0fefb00dc4a9752ce45933c255f4"
+    },
+    {
+      "name": "rot_catalog.bin",
+      "sender_bytes": 19819384214,
+      "receiver_bytes": 19819384214,
+      "sender_sha256": "9401a9f7b3bf753ed7347c188b62be68c024f5c16afa0ed57f541f78530b618f",
+      "receiver_sha256": "9401a9f7b3bf753ed7347c188b62be68c024f5c16afa0ed57f541f78530b618f"
+    }
+  ],
+  "rotation_map_payload_bytes": 19819384214,
+  "client_stream_bytes": 19970399268
+}

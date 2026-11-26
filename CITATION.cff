@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this study and identify the repository commit, hardware and key-preparation cohort used."
+title: "When do two more rotation keys pay for themselves? An encrypted ConvMNIST latency study"
+type: software
+authors:
+  - family-names: Suryadevara
+    given-names: Rohit
+repository-code: "https://github.com/rohit661x/rotation-key-latency"
+keywords:
+  - CKKS
+  - homomorphic encryption
+  - encrypted inference
+  - reproducible research
