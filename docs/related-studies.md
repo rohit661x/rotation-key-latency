@@ -1,4 +1,12 @@
-# Rotation-key thresholds in encrypted convolution
+# Rotation-key studies: setup thresholds and evaluation latency
+
+## CKKS folding and conjugation follow-up
+
+The [December 2026 Lattigo study](../studies/ckks-folding/) measures evaluator work on a synthetic 64-channel, 8×8 layer. The folded replicated kernel reduced isolated level-7 latency from 578.101 ms to 302.840 ms, while changing the valid output from periodic to block 0. Its 343.210 ms result after adding a separate repair timing is a component estimate. In the conjugation-order follow-up, moving conjugation after rescaling reduced its direct cost but failed the registered worst-slot precision requirement. The current decision remains `before` at both tested levels.
+
+Run `python3 studies/ckks-folding/verify.py` for the recorded numerical evidence and `python3 studies/ckks-folding/math/check_complex_bound.py` for the independent cleartext counterexample. The [corrections](../studies/ckks-folding/corrections.md) distinguish the restricted mathematical bound from the erroneous universal claim in the source archive. This study concerns evaluation-time key switching; it does not measure key-generation or network-upload latency. Its output contracts and hypotheses are separate from the fixed-view stencil certificates below.
+
+## Rotation-key thresholds in encrypted convolution
 
 How many rotations are worth executing to reduce setup bytes? For a pitch-eight CKKS stencil with a fixed downstream inventory, all call caps from eight through twelve require three key promotions. Thirteen rotations reduce the minimum to two. At two measured levels this saved 4,194,368 and 6,291,552 cold setup bytes while increasing the time to produce the views. Replay the exact threshold with `python3 studies/rotation-threshold/verify.py` from the repository root. [Assumptions, lower bound, witnesses and measurements](../studies/rotation-threshold/README.md)
 

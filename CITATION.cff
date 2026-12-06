@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "Cite this study and identify the repository commit, hardware and key-preparation cohort used."
-title: "When do two more rotation keys pay for themselves? An encrypted ConvMNIST latency study"
+message: "Cite this repository and identify the commit, individual study, hardware and measurement cohort used."
+title: "Rotation-key latency in encrypted inference: setup costs, client latency, and CKKS evaluation"
 type: software
 authors:
   - family-names: Suryadevara
@@ -10,4 +10,6 @@ keywords:
   - CKKS
   - homomorphic encryption
   - encrypted inference
+  - rotation keys
+  - CKKS folding
   - reproducible research

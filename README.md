@@ -1,22 +1,29 @@
-# When do two more rotation keys pay for themselves?
+# Rotation-key latency in encrypted inference
 
-In the tested ConvMNIST configuration, a client using CKKS homomorphic encryption can send 17 rotation keys up front and upload two more if an encrypted inference session continues. The extra keys let the evaluator rearrange encrypted values in fewer steps. The client pays for the upload immediately and recovers that cost only if enough later predictions finish sooner.
+This repository studies how rotation-key choices affect setup bytes, client response time, and CKKS evaluation latency. Each experiment identifies its workload, output contract, and measurement unit.
 
-In this ConvMNIST experiment, **the prepared-key upgrade recovered its cost by prediction 12 on one Mac**. On a separate M5 Pro client and M5 MacBook Air evaluator, **the same upgrade was still 161 ms slower at prediction 12**. At prediction 24 it was 9 ms faster on average, with a 95% interval ranging from 114 ms faster to 127 ms slower. The single-Mac cutoff did not carry over to this pair.
+**December 6, 2026 update — CKKS folding and conjugation.** The new [Lattigo study](studies/ckks-folding/) adds the November 29–December 4 folding and conjugation-order results, selected raw observations, an offline verifier, and the evaluation's corrections. A folded replicated kernel had 47.6% lower layer latency than the periodic fold at input level 7, but only block 0 was valid; restoring the layout remains a component estimate. Moving conjugation after rescaling produced estimated total-layer latency reductions of 0.14–1.81% across the reported rows, with one interval including zero, and did not meet the registered precision requirement. **Keep conjugation before rescaling for this configuration.** These are evaluation-time measurements; key generation is outside their timed region.
 
-![Time since the fifth prediction, adaptive policy minus fixed 17. At request 12 the upgrade was 161 ms slower, with a 95% interval of 92 to 237 ms slower. At request 24 it was 9 ms faster, with an interval from 114 ms faster to 127 ms slower.](figures/two-mac-recovery.svg)
+**Explore:** [CKKS folding and conjugation](studies/ckks-folding/) · [Evaluation corrections](studies/ckks-folding/corrections.md) · [ConvMNIST measurements](#when-do-two-more-rotation-keys-pay-for-themselves) · [Stencil and ResNet20 studies](docs/related-studies.md) · [Research lab](https://github.com/rohit661x/research-lab)
 
-**Explore:** [Replay the measurements](#replay-the-measurements) · [Two-Mac results](#two-physical-macs) · [Earlier stencil and ResNet20 certificates](docs/related-studies.md) · [Research lab](https://github.com/rohit661x/research-lab)
-
-## Three questions, three kinds of evidence
+## Four questions, four kinds of evidence
 
 | Question | What the evidence establishes |
 | --- | --- |
 | How many rotations first reduce the minimum upload for a fixed stencil? | [Exact threshold](studies/rotation-threshold/): on the specified pitch-eight register, the first cheaper schedule needs 13 calls. |
 | Does a smaller stage map reduce the whole client setup? | [Whole-model ResNet20 upload](studies/resnet20-upload/): the nine-call schedule saved 113,253,540 bytes with phase files. The saving disappeared with one shared catalog. |
 | Do extra keys improve response time on a real client/server pair? | [ConvMNIST latency](#two-physical-macs): the request-12 payoff seen on one Mac did not reproduce on two. |
+| Does reducing or moving evaluator work improve a CKKS layer? | [Folding and conjugation](studies/ckks-folding/): large isolated-kernel gains change the output layout; smaller conjugation-order gains fail the precision requirement. |
 
-These are different workloads and endpoints. A rotation-call budget in the first study is not a request number or a provisioned key count in the last.
+These are different workloads and endpoints. A rotation-call budget, provisioned key count, request number, and evaluation-time key switch answer different questions. The Lattigo results do not change the ConvMNIST request-12 finding or the finite stencil certificate.
+
+## When do two more rotation keys pay for themselves?
+
+In the tested ConvMNIST configuration, a client using CKKS homomorphic encryption can send 17 rotation keys up front and upload two more if an encrypted inference session continues. The extra keys let the evaluator rearrange encrypted values in fewer steps. The client pays for the upload immediately and recovers that cost only if enough later predictions finish sooner.
+
+In this ConvMNIST experiment, **the prepared-key upgrade recovered its cost by prediction 12 on one Mac**. On a separate M5 Pro client and M5 MacBook Air evaluator, **the same upgrade was still 161 ms slower at prediction 12**. At prediction 24 it was 9 ms faster on average, with a 95% interval ranging from 114 ms faster to 127 ms slower. The single-Mac cutoff did not carry over to this pair.
+
+![Time since the fifth prediction, adaptive policy minus fixed 17. At request 12 the upgrade was 161 ms slower, with a 95% interval of 92 to 237 ms slower. At request 24 it was 9 ms faster, with an interval from 114 ms faster to 127 ms slower.](figures/two-mac-recovery.svg)
 
 ## Replay the measurements
 
@@ -27,6 +34,18 @@ python3 verify.py
 ```
 
 The verifier reconciles the single-Mac client and evaluator journals, rebuilds scalar predictions from the images and weights, and regenerates the HTML report byte for byte. For the two-Mac prepared cohort it recomputes the four policy means, paired comparisons and three bootstrap intervals from the published timing table. A successful replay prints two lines beginning with `PASS`. [Verifier](verify.py) · [Artifact checksums](SHA256SUMS)
+
+The other studies have their own offline checks. All six commands, including the ConvMNIST replay above, run in [continuous integration](.github/workflows/replay.yml).
+
+```sh
+python3 -B studies/verify_thresholds.py
+python3 studies/resnet20-upload/verify.py
+python3 studies/rotation-threshold/verify.py
+python3 studies/ckks-folding/verify.py
+python3 studies/ckks-folding/math/check_complex_bound.py
+```
+
+The new CKKS verifier recomputes the selected S1 medians and S2 paired statistics from archived records. The mathematical check is a cleartext identity check. Neither command collects new encrypted timings. [Replay scope and provenance](studies/ckks-folding/#replay-and-provenance)
 
 ## The experiment
 
@@ -70,4 +89,4 @@ The ZIP contains the single-Mac journals, model and fixtures, protocol, and offl
 
 To regenerate the chart, install `reportlab==4.4.9` in a plotting environment and run `python3 figures/plot_recovery.py`. The one-command study replay works independently of that plotting package. [Figure source](figures/plot_recovery.py)
 
-Rohit Suryadevara maintains this study. Research preparation and code were predominantly AI-generated. Cite the commit, hardware and cohort when quoting a timing. The attribution guide identifies the model, data licenses, and provenance of the replay archive. [Citation metadata](CITATION.cff) · [Attribution and reuse](docs/attribution.md) · [Related studies](docs/related-studies.md) · [Research portfolio](https://github.com/rohit661x/research-lab)
+Rohit Suryadevara maintains these studies. Research preparation and code were predominantly AI-generated. Cite the commit, study, hardware and cohort when quoting a timing. The attribution guide identifies the model, data licenses, and provenance of each evidence package. [Citation metadata](CITATION.cff) · [Attribution and reuse](docs/attribution.md) · [Related studies](docs/related-studies.md) · [Research portfolio](https://github.com/rohit661x/research-lab)

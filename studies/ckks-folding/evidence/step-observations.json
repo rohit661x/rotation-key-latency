@@ -1,0 +1,1627 @@
+{
+  "power_logs": {
+    "R043_conjorder_mains": {
+      "events": [
+        {
+          "source": "Battery Power",
+          "source_line": 5,
+          "text": "2026-12-04 10:06:31 -0500   Using Batt(Charge: 24)",
+          "time": "2026-12-04 10:06:31"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 6,
+          "text": "2026-12-04 10:22:33 -0500   Using Batt(Charge: 24)",
+          "time": "2026-12-04 10:22:33"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 7,
+          "text": "2026-12-04 10:37:40 -0500   Using Batt(Charge: 24)",
+          "time": "2026-12-04 10:37:40"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 8,
+          "text": "2026-12-04 10:37:41 -0500   Using Batt(Charge: 24)",
+          "time": "2026-12-04 10:37:41"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 9,
+          "text": "2026-12-04 10:54:10 -0500   Using Batt(Charge: 24)",
+          "time": "2026-12-04 10:54:10"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 10,
+          "text": "2026-12-04 10:54:11 -0500   Using Batt(Charge: 23)",
+          "time": "2026-12-04 10:54:11"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 11,
+          "text": "2026-12-04 11:07:31 -0500   Using Batt(Charge: 23)",
+          "time": "2026-12-04 11:07:31"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 12,
+          "text": "2026-12-04 11:16:43 -0500   Using Batt(Charge: 22)",
+          "time": "2026-12-04 11:16:43"
+        },
+        {
+          "source": "AC Power",
+          "source_line": 13,
+          "text": "2026-12-04 11:28:02 -0500   Using AC(Charge: 19)",
+          "time": "2026-12-04 11:28:02"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 14,
+          "text": "2026-12-04 11:31:47 -0500   Using Batt(Charge: 17)",
+          "time": "2026-12-04 11:31:47"
+        },
+        {
+          "source": "AC Power",
+          "source_line": 15,
+          "text": "2026-12-04 11:31:50 -0500   Using AC(Charge: 17)",
+          "time": "2026-12-04 11:31:50"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 16,
+          "text": "2026-12-04 11:31:54 -0500   Using Batt(Charge: 17)",
+          "time": "2026-12-04 11:31:54"
+        },
+        {
+          "source": "AC Power",
+          "source_line": 17,
+          "text": "2026-12-04 11:35:39 -0500   Using AC(Charge: 15)",
+          "time": "2026-12-04 11:35:39"
+        }
+      ],
+      "observed_through": "2026-12-04 11:39:33",
+      "source_path": "analysis/R043_conjorder_mains/power_log.txt"
+    },
+    "R044_conjorder_foldpar_mains": {
+      "events": [
+        {
+          "source": "Battery Power",
+          "source_line": 5,
+          "text": "2026-12-04 10:06:31 -0500   Using Batt(Charge: 24)",
+          "time": "2026-12-04 10:06:31"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 6,
+          "text": "2026-12-04 10:22:33 -0500   Using Batt(Charge: 24)",
+          "time": "2026-12-04 10:22:33"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 7,
+          "text": "2026-12-04 10:37:40 -0500   Using Batt(Charge: 24)",
+          "time": "2026-12-04 10:37:40"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 8,
+          "text": "2026-12-04 10:37:41 -0500   Using Batt(Charge: 24)",
+          "time": "2026-12-04 10:37:41"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 9,
+          "text": "2026-12-04 10:54:10 -0500   Using Batt(Charge: 24)",
+          "time": "2026-12-04 10:54:10"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 10,
+          "text": "2026-12-04 10:54:11 -0500   Using Batt(Charge: 23)",
+          "time": "2026-12-04 10:54:11"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 11,
+          "text": "2026-12-04 11:07:31 -0500   Using Batt(Charge: 23)",
+          "time": "2026-12-04 11:07:31"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 12,
+          "text": "2026-12-04 11:16:43 -0500   Using Batt(Charge: 22)",
+          "time": "2026-12-04 11:16:43"
+        },
+        {
+          "source": "AC Power",
+          "source_line": 13,
+          "text": "2026-12-04 11:28:02 -0500   Using AC(Charge: 19)",
+          "time": "2026-12-04 11:28:02"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 14,
+          "text": "2026-12-04 11:31:47 -0500   Using Batt(Charge: 17)",
+          "time": "2026-12-04 11:31:47"
+        },
+        {
+          "source": "AC Power",
+          "source_line": 15,
+          "text": "2026-12-04 11:31:50 -0500   Using AC(Charge: 17)",
+          "time": "2026-12-04 11:31:50"
+        },
+        {
+          "source": "Battery Power",
+          "source_line": 16,
+          "text": "2026-12-04 11:31:54 -0500   Using Batt(Charge: 17)",
+          "time": "2026-12-04 11:31:54"
+        },
+        {
+          "source": "AC Power",
+          "source_line": 17,
+          "text": "2026-12-04 11:35:39 -0500   Using AC(Charge: 15)",
+          "time": "2026-12-04 11:35:39"
+        }
+      ],
+      "observed_through": "2026-12-04 12:20:28",
+      "source_path": "analysis/R044_conjorder_foldpar_mains/power_log.txt"
+    }
+  },
+  "schema_version": 1,
+  "steps": {
+    "R031_validate/v01_R8_seed2_p1": {
+      "environment_source": "runs/R031_validate/v01_R8_seed2_p1/environment.txt",
+      "exit_status": 0,
+      "exit_status_source": "runs/R031_validate/v01_R8_seed2_p1/exit_status.txt",
+      "expected_groups": [
+        {
+          "arm": "plain",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "plain",
+          "level": 7,
+          "option": 5,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "fold",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "fold",
+          "level": 7,
+          "option": 5,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "par",
+          "level": 7,
+          "option": 320,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "foldpar",
+          "level": 7,
+          "option": 384,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "repair",
+          "level": 7,
+          "option": 320,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "plain",
+          "level": 2,
+          "option": 4,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "plain",
+          "level": 2,
+          "option": 5,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "fold",
+          "level": 2,
+          "option": 4,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "fold",
+          "level": 2,
+          "option": 5,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "par",
+          "level": 2,
+          "option": 320,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "foldpar",
+          "level": 2,
+          "option": 384,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "repair",
+          "level": 2,
+          "option": 320,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        }
+      ],
+      "power_evidence": "start/end snapshots only",
+      "quiet_host_requirement_met": false,
+      "recorded_check_failures": [],
+      "recorder_excerpt": [
+        {
+          "source_line": 42,
+          "text": "time 2026-11-29 19:43:50 -0500"
+        },
+        {
+          "source_line": 44,
+          "text": "19:43  up 26 days,  7:42, 8 users, load averages: 10.13 13.15 18.21"
+        },
+        {
+          "source_line": 46,
+          "text": "Now drawing from 'Battery Power'"
+        },
+        {
+          "source_line": 73,
+          "text": "time 2026-11-29 19:47:00 -0500"
+        },
+        {
+          "source_line": 76,
+          "text": "19:47  up 26 days,  7:45, 8 users, load averages: 9.72 12.30 16.86"
+        },
+        {
+          "source_line": 78,
+          "text": "Now drawing from 'Battery Power'"
+        }
+      ],
+      "session": "S1",
+      "snapshots": {
+        "after": {
+          "load_averages": [
+            9.72,
+            12.3,
+            16.86
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-11-29 19:47:00"
+        },
+        "before": {
+          "load_averages": [
+            10.13,
+            13.15,
+            18.21
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-11-29 19:43:50"
+        }
+      },
+      "stdout_source": "runs/R031_validate/v01_R8_seed2_p1/stdout.txt",
+      "time_zone": "America/Toronto (UTC-05:00 at these dates)"
+    },
+    "R031_validate/v01_R8_seed2_p2": {
+      "environment_source": "runs/R031_validate/v01_R8_seed2_p2/environment.txt",
+      "exit_status": 0,
+      "exit_status_source": "runs/R031_validate/v01_R8_seed2_p2/exit_status.txt",
+      "expected_groups": [
+        {
+          "arm": "repair",
+          "level": 7,
+          "option": 320,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "foldpar",
+          "level": 7,
+          "option": 384,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "par",
+          "level": 7,
+          "option": 320,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "fold",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "fold",
+          "level": 7,
+          "option": 5,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "plain",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "plain",
+          "level": 7,
+          "option": 5,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "repair",
+          "level": 2,
+          "option": 320,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "foldpar",
+          "level": 2,
+          "option": 384,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "par",
+          "level": 2,
+          "option": 320,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "fold",
+          "level": 2,
+          "option": 4,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "fold",
+          "level": 2,
+          "option": 5,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "plain",
+          "level": 2,
+          "option": 4,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "plain",
+          "level": 2,
+          "option": 5,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        }
+      ],
+      "power_evidence": "start/end snapshots only",
+      "quiet_host_requirement_met": false,
+      "recorded_check_failures": [],
+      "recorder_excerpt": [
+        {
+          "source_line": 50,
+          "text": "time 2026-11-29 20:01:54 -0500"
+        },
+        {
+          "source_line": 52,
+          "text": "20:01  up 26 days, 8 hrs, 8 users, load averages: 31.05 19.90 16.75"
+        },
+        {
+          "source_line": 54,
+          "text": "Now drawing from 'AC Power'"
+        },
+        {
+          "source_line": 81,
+          "text": "time 2026-11-29 20:05:05 -0500"
+        },
+        {
+          "source_line": 84,
+          "text": "20:05  up 26 days,  8:03, 8 users, load averages: 39.11 28.03 20.75"
+        },
+        {
+          "source_line": 86,
+          "text": "Now drawing from 'AC Power'"
+        }
+      ],
+      "session": "S1",
+      "snapshots": {
+        "after": {
+          "load_averages": [
+            39.11,
+            28.03,
+            20.75
+          ],
+          "power_source": "AC Power",
+          "time": "2026-11-29 20:05:05"
+        },
+        "before": {
+          "load_averages": [
+            31.05,
+            19.9,
+            16.75
+          ],
+          "power_source": "AC Power",
+          "time": "2026-11-29 20:01:54"
+        }
+      },
+      "stdout_source": "runs/R031_validate/v01_R8_seed2_p2/stdout.txt",
+      "time_zone": "America/Toronto (UTC-05:00 at these dates)"
+    },
+    "R031_validate/v11_R8_bsgs1_control_p1": {
+      "environment_source": "runs/R031_validate/v11_R8_bsgs1_control_p1/environment.txt",
+      "exit_status": 0,
+      "exit_status_source": "runs/R031_validate/v11_R8_bsgs1_control_p1/exit_status.txt",
+      "expected_groups": [
+        {
+          "arm": "plain",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "plain",
+          "level": 7,
+          "option": 5,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        }
+      ],
+      "power_evidence": "start/end snapshots only",
+      "quiet_host_requirement_met": false,
+      "recorded_check_failures": [],
+      "recorder_excerpt": [
+        {
+          "source_line": 47,
+          "text": "time 2026-11-29 19:56:50 -0500"
+        },
+        {
+          "source_line": 49,
+          "text": "19:56  up 26 days,  7:55, 8 users, load averages: 23.92 13.62 14.58"
+        },
+        {
+          "source_line": 51,
+          "text": "Now drawing from 'Battery Power'"
+        },
+        {
+          "source_line": 78,
+          "text": "time 2026-11-29 19:57:34 -0500"
+        },
+        {
+          "source_line": 81,
+          "text": "19:57  up 26 days,  7:55, 8 users, load averages: 19.71 13.79 14.58"
+        },
+        {
+          "source_line": 83,
+          "text": "Now drawing from 'Battery Power'"
+        }
+      ],
+      "session": "S1",
+      "snapshots": {
+        "after": {
+          "load_averages": [
+            19.71,
+            13.79,
+            14.58
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-11-29 19:57:34"
+        },
+        "before": {
+          "load_averages": [
+            23.92,
+            13.62,
+            14.58
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-11-29 19:56:50"
+        }
+      },
+      "stdout_source": "runs/R031_validate/v11_R8_bsgs1_control_p1/stdout.txt",
+      "time_zone": "America/Toronto (UTC-05:00 at these dates)"
+    },
+    "R031_validate/v11_R8_bsgs1_control_p2": {
+      "environment_source": "runs/R031_validate/v11_R8_bsgs1_control_p2/environment.txt",
+      "exit_status": 0,
+      "exit_status_source": "runs/R031_validate/v11_R8_bsgs1_control_p2/exit_status.txt",
+      "expected_groups": [
+        {
+          "arm": "plain",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "plain",
+          "level": 7,
+          "option": 5,
+          "orders": [
+            "default"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        }
+      ],
+      "power_evidence": "start/end snapshots only",
+      "quiet_host_requirement_met": false,
+      "recorded_check_failures": [],
+      "recorder_excerpt": [
+        {
+          "source_line": 52,
+          "text": "time 2026-11-29 20:14:58 -0500"
+        },
+        {
+          "source_line": 54,
+          "text": "20:14  up 26 days,  8:13, 8 users, load averages: 37.88 32.66 26.81"
+        },
+        {
+          "source_line": 56,
+          "text": "Now drawing from 'Battery Power'"
+        },
+        {
+          "source_line": 83,
+          "text": "time 2026-11-29 20:15:43 -0500"
+        },
+        {
+          "source_line": 86,
+          "text": "20:15  up 26 days,  8:13, 8 users, load averages: 30.30 31.07 26.50"
+        },
+        {
+          "source_line": 88,
+          "text": "Now drawing from 'Battery Power'"
+        }
+      ],
+      "session": "S1",
+      "snapshots": {
+        "after": {
+          "load_averages": [
+            30.3,
+            31.07,
+            26.5
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-11-29 20:15:43"
+        },
+        "before": {
+          "load_averages": [
+            37.88,
+            32.66,
+            26.81
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-11-29 20:14:58"
+        }
+      },
+      "stdout_source": "runs/R031_validate/v11_R8_bsgs1_control_p2/stdout.txt",
+      "time_zone": "America/Toronto (UTC-05:00 at these dates)"
+    },
+    "R031_validate/v14_R8_seed3_p1": {
+      "environment_source": "runs/R031_validate/v14_R8_seed3_p1/environment.txt",
+      "exit_status": 0,
+      "exit_status_source": "runs/R031_validate/v14_R8_seed3_p1/exit_status.txt",
+      "expected_groups": [
+        {
+          "arm": "plain",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "default"
+          ],
+          "seed": 3,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "fold",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "default"
+          ],
+          "seed": 3,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "par",
+          "level": 7,
+          "option": 320,
+          "orders": [
+            "default"
+          ],
+          "seed": 3,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        },
+        {
+          "arm": "foldpar",
+          "level": 7,
+          "option": 384,
+          "orders": [
+            "default"
+          ],
+          "seed": 3,
+          "timed_evaluations_per_order": 5,
+          "warm_evaluations_per_order": 1
+        }
+      ],
+      "power_evidence": "start/end snapshots only",
+      "quiet_host_requirement_met": false,
+      "recorded_check_failures": [],
+      "recorder_excerpt": [
+        {
+          "source_line": 50,
+          "text": "time 2026-11-29 20:01:16 -0500"
+        },
+        {
+          "source_line": 52,
+          "text": "20:01  up 26 days,  7:59, 8 users, load averages: 27.86 17.95 15.95"
+        },
+        {
+          "source_line": 54,
+          "text": "Now drawing from 'AC Power'"
+        },
+        {
+          "source_line": 81,
+          "text": "time 2026-11-29 20:01:51 -0500"
+        },
+        {
+          "source_line": 84,
+          "text": "20:01  up 26 days, 8 hrs, 8 users, load averages: 30.09 19.52 16.60"
+        },
+        {
+          "source_line": 86,
+          "text": "Now drawing from 'AC Power'"
+        }
+      ],
+      "session": "S1",
+      "snapshots": {
+        "after": {
+          "load_averages": [
+            30.09,
+            19.52,
+            16.6
+          ],
+          "power_source": "AC Power",
+          "time": "2026-11-29 20:01:51"
+        },
+        "before": {
+          "load_averages": [
+            27.86,
+            17.95,
+            15.95
+          ],
+          "power_source": "AC Power",
+          "time": "2026-11-29 20:01:16"
+        }
+      },
+      "stdout_source": "runs/R031_validate/v14_R8_seed3_p1/stdout.txt",
+      "time_zone": "America/Toronto (UTC-05:00 at these dates)"
+    },
+    "R040_conjorder/c01_correctness": {
+      "environment_source": "runs/R040_conjorder/c01_correctness/environment.txt",
+      "exit_status": 0,
+      "exit_status_source": "runs/R040_conjorder/c01_correctness/exit_status.txt",
+      "expected_groups": [
+        {
+          "arm": "fold",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "before",
+            "after",
+            "omit"
+          ],
+          "seed": 1,
+          "timed_evaluations_per_order": 2,
+          "warm_evaluations_per_order": 0
+        },
+        {
+          "arm": "fold",
+          "level": 2,
+          "option": 4,
+          "orders": [
+            "before",
+            "after",
+            "omit"
+          ],
+          "seed": 1,
+          "timed_evaluations_per_order": 2,
+          "warm_evaluations_per_order": 0
+        }
+      ],
+      "power_evidence": "start/end snapshots only",
+      "quiet_host_requirement_met": false,
+      "recorded_check_failures": [],
+      "recorder_excerpt": [
+        {
+          "source_line": 42,
+          "text": "time 2026-12-01 15:20:03 -0500"
+        },
+        {
+          "source_line": 44,
+          "text": "15:20  up 28 days,  3:18, 8 users, load averages: 11.46 16.14 21.73"
+        },
+        {
+          "source_line": 46,
+          "text": "Now drawing from 'Battery Power'"
+        },
+        {
+          "source_line": 73,
+          "text": "time 2026-12-01 15:20:19 -0500"
+        },
+        {
+          "source_line": 76,
+          "text": "15:20  up 28 days,  3:18, 8 users, load averages: 11.71 16.00 21.58"
+        },
+        {
+          "source_line": 78,
+          "text": "Now drawing from 'Battery Power'"
+        }
+      ],
+      "session": "S2",
+      "snapshots": {
+        "after": {
+          "load_averages": [
+            11.71,
+            16.0,
+            21.58
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-12-01 15:20:19"
+        },
+        "before": {
+          "load_averages": [
+            11.46,
+            16.14,
+            21.73
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-12-01 15:20:03"
+        }
+      },
+      "stdout_source": "runs/R040_conjorder/c01_correctness/stdout.txt",
+      "time_zone": "America/Toronto (UTC-05:00 at these dates)"
+    },
+    "R040_conjorder/c02_paired_main": {
+      "environment_source": "runs/R040_conjorder/c02_paired_main/environment.txt",
+      "exit_status": 0,
+      "exit_status_source": "runs/R040_conjorder/c02_paired_main/exit_status.txt",
+      "expected_groups": [
+        {
+          "arm": "fold",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "before",
+            "after",
+            "omit"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 60,
+          "warm_evaluations_per_order": 4
+        },
+        {
+          "arm": "fold",
+          "level": 2,
+          "option": 4,
+          "orders": [
+            "before",
+            "after",
+            "omit"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 60,
+          "warm_evaluations_per_order": 4
+        }
+      ],
+      "power_evidence": "start/end snapshots only",
+      "quiet_host_requirement_met": false,
+      "recorded_check_failures": [],
+      "recorder_excerpt": [
+        {
+          "source_line": 42,
+          "text": "time 2026-12-01 15:20:30 -0500"
+        },
+        {
+          "source_line": 44,
+          "text": "15:20  up 28 days,  3:18, 8 users, load averages: 11.16 15.67 21.36"
+        },
+        {
+          "source_line": 46,
+          "text": "Now drawing from 'Battery Power'"
+        },
+        {
+          "source_line": 73,
+          "text": "time 2026-12-01 15:23:16 -0500"
+        },
+        {
+          "source_line": 76,
+          "text": "15:23  up 28 days,  3:21, 8 users, load averages: 7.96 13.32 19.44"
+        },
+        {
+          "source_line": 78,
+          "text": "Now drawing from 'Battery Power'"
+        }
+      ],
+      "session": "S2",
+      "snapshots": {
+        "after": {
+          "load_averages": [
+            7.96,
+            13.32,
+            19.44
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-12-01 15:23:16"
+        },
+        "before": {
+          "load_averages": [
+            11.16,
+            15.67,
+            21.36
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-12-01 15:20:30"
+        }
+      },
+      "stdout_source": "runs/R040_conjorder/c02_paired_main/stdout.txt",
+      "time_zone": "America/Toronto (UTC-05:00 at these dates)"
+    },
+    "R040_conjorder/c03_paired_seed3": {
+      "environment_source": "runs/R040_conjorder/c03_paired_seed3/environment.txt",
+      "exit_status": 0,
+      "exit_status_source": "runs/R040_conjorder/c03_paired_seed3/exit_status.txt",
+      "expected_groups": [
+        {
+          "arm": "fold",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "before",
+            "after",
+            "omit"
+          ],
+          "seed": 3,
+          "timed_evaluations_per_order": 60,
+          "warm_evaluations_per_order": 4
+        },
+        {
+          "arm": "fold",
+          "level": 2,
+          "option": 4,
+          "orders": [
+            "before",
+            "after",
+            "omit"
+          ],
+          "seed": 3,
+          "timed_evaluations_per_order": 60,
+          "warm_evaluations_per_order": 4
+        }
+      ],
+      "power_evidence": "start/end snapshots only",
+      "quiet_host_requirement_met": false,
+      "recorded_check_failures": [],
+      "recorder_excerpt": [
+        {
+          "source_line": 42,
+          "text": "time 2026-12-01 15:23:33 -0500"
+        },
+        {
+          "source_line": 44,
+          "text": "15:23  up 28 days,  3:21, 8 users, load averages: 8.86 13.26 19.31"
+        },
+        {
+          "source_line": 46,
+          "text": "Now drawing from 'Battery Power'"
+        },
+        {
+          "source_line": 73,
+          "text": "time 2026-12-01 15:26:19 -0500"
+        },
+        {
+          "source_line": 76,
+          "text": "15:26  up 28 days,  3:24, 8 users, load averages: 20.68 17.08 19.81"
+        },
+        {
+          "source_line": 78,
+          "text": "Now drawing from 'Battery Power'"
+        }
+      ],
+      "session": "S2",
+      "snapshots": {
+        "after": {
+          "load_averages": [
+            20.68,
+            17.08,
+            19.81
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-12-01 15:26:19"
+        },
+        "before": {
+          "load_averages": [
+            8.86,
+            13.26,
+            19.31
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-12-01 15:23:33"
+        }
+      },
+      "stdout_source": "runs/R040_conjorder/c03_paired_seed3/stdout.txt",
+      "time_zone": "America/Toronto (UTC-05:00 at these dates)"
+    },
+    "R040_conjorder/c04_foldpar": {
+      "environment_source": "runs/R040_conjorder/c04_foldpar/environment.txt",
+      "exit_status": 0,
+      "exit_status_source": "runs/R040_conjorder/c04_foldpar/exit_status.txt",
+      "expected_groups": [
+        {
+          "arm": "foldpar",
+          "level": 7,
+          "option": 384,
+          "orders": [
+            "before",
+            "after"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 60,
+          "warm_evaluations_per_order": 4
+        },
+        {
+          "arm": "foldpar",
+          "level": 2,
+          "option": 384,
+          "orders": [
+            "before",
+            "after"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 60,
+          "warm_evaluations_per_order": 4
+        }
+      ],
+      "power_evidence": "start/end snapshots only",
+      "quiet_host_requirement_met": false,
+      "recorded_check_failures": [],
+      "recorder_excerpt": [
+        {
+          "source_line": 42,
+          "text": "time 2026-12-01 15:26:29 -0500"
+        },
+        {
+          "source_line": 44,
+          "text": "15:26  up 28 days,  3:24, 8 users, load averages: 17.94 16.64 19.61"
+        },
+        {
+          "source_line": 46,
+          "text": "Now drawing from 'Battery Power'"
+        },
+        {
+          "source_line": 73,
+          "text": "time 2026-12-01 15:27:33 -0500"
+        },
+        {
+          "source_line": 76,
+          "text": "15:27  up 28 days,  3:25, 8 users, load averages: 16.37 16.51 19.36"
+        },
+        {
+          "source_line": 78,
+          "text": "Now drawing from 'Battery Power'"
+        }
+      ],
+      "session": "S2",
+      "snapshots": {
+        "after": {
+          "load_averages": [
+            16.37,
+            16.51,
+            19.36
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-12-01 15:27:33"
+        },
+        "before": {
+          "load_averages": [
+            17.94,
+            16.64,
+            19.61
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-12-01 15:26:29"
+        }
+      },
+      "stdout_source": "runs/R040_conjorder/c04_foldpar/stdout.txt",
+      "time_zone": "America/Toronto (UTC-05:00 at these dates)"
+    },
+    "R043_conjorder_mains/c01_correctness": {
+      "environment_source": "runs/R043_conjorder_mains/c01_correctness/environment.txt",
+      "exit_status": 0,
+      "exit_status_source": "runs/R043_conjorder_mains/c01_correctness/exit_status.txt",
+      "expected_groups": [
+        {
+          "arm": "fold",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "before",
+            "after",
+            "omit"
+          ],
+          "seed": 1,
+          "timed_evaluations_per_order": 2,
+          "warm_evaluations_per_order": 0
+        },
+        {
+          "arm": "fold",
+          "level": 2,
+          "option": 4,
+          "orders": [
+            "before",
+            "after",
+            "omit"
+          ],
+          "seed": 1,
+          "timed_evaluations_per_order": 2,
+          "warm_evaluations_per_order": 0
+        }
+      ],
+      "power_evidence": "system source-change log plus recorder start/end snapshots",
+      "quiet_host_requirement_met": false,
+      "recorded_check_failures": [],
+      "recorder_excerpt": [
+        {
+          "source_line": 42,
+          "text": "time 2026-12-04 11:28:17 -0500"
+        },
+        {
+          "source_line": 44,
+          "text": "11:28  up 30 days, 23:26, 8 users, load averages: 19.05 26.17 48.43"
+        },
+        {
+          "source_line": 46,
+          "text": "Now drawing from 'AC Power'"
+        },
+        {
+          "source_line": 73,
+          "text": "time 2026-12-04 11:28:33 -0500"
+        },
+        {
+          "source_line": 76,
+          "text": "11:28  up 30 days, 23:26, 8 users, load averages: 24.30 26.93 48.19"
+        },
+        {
+          "source_line": 78,
+          "text": "Now drawing from 'AC Power'"
+        }
+      ],
+      "session": "S2",
+      "snapshots": {
+        "after": {
+          "load_averages": [
+            24.3,
+            26.93,
+            48.19
+          ],
+          "power_source": "AC Power",
+          "time": "2026-12-04 11:28:33"
+        },
+        "before": {
+          "load_averages": [
+            19.05,
+            26.17,
+            48.43
+          ],
+          "power_source": "AC Power",
+          "time": "2026-12-04 11:28:17"
+        }
+      },
+      "stdout_source": "runs/R043_conjorder_mains/c01_correctness/stdout.txt",
+      "time_zone": "America/Toronto (UTC-05:00 at these dates)"
+    },
+    "R043_conjorder_mains/c02_paired_main": {
+      "environment_source": "runs/R043_conjorder_mains/c02_paired_main/environment.txt",
+      "exit_status": 0,
+      "exit_status_source": "runs/R043_conjorder_mains/c02_paired_main/exit_status.txt",
+      "expected_groups": [
+        {
+          "arm": "fold",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "before",
+            "after",
+            "omit"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 60,
+          "warm_evaluations_per_order": 4
+        },
+        {
+          "arm": "fold",
+          "level": 2,
+          "option": 4,
+          "orders": [
+            "before",
+            "after",
+            "omit"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 60,
+          "warm_evaluations_per_order": 4
+        }
+      ],
+      "power_evidence": "system source-change log plus recorder start/end snapshots",
+      "quiet_host_requirement_met": false,
+      "recorded_check_failures": [],
+      "recorder_excerpt": [
+        {
+          "source_line": 42,
+          "text": "time 2026-12-04 11:28:36 -0500"
+        },
+        {
+          "source_line": 44,
+          "text": "11:28  up 30 days, 23:26, 8 users, load averages: 24.30 26.93 48.19"
+        },
+        {
+          "source_line": 46,
+          "text": "Now drawing from 'AC Power'"
+        },
+        {
+          "source_line": 73,
+          "text": "time 2026-12-04 11:31:23 -0500"
+        },
+        {
+          "source_line": 76,
+          "text": "11:31  up 30 days, 23:29, 8 users, load averages: 20.70 22.52 42.52"
+        },
+        {
+          "source_line": 78,
+          "text": "Now drawing from 'AC Power'"
+        }
+      ],
+      "session": "S2",
+      "snapshots": {
+        "after": {
+          "load_averages": [
+            20.7,
+            22.52,
+            42.52
+          ],
+          "power_source": "AC Power",
+          "time": "2026-12-04 11:31:23"
+        },
+        "before": {
+          "load_averages": [
+            24.3,
+            26.93,
+            48.19
+          ],
+          "power_source": "AC Power",
+          "time": "2026-12-04 11:28:36"
+        }
+      },
+      "stdout_source": "runs/R043_conjorder_mains/c02_paired_main/stdout.txt",
+      "time_zone": "America/Toronto (UTC-05:00 at these dates)"
+    },
+    "R043_conjorder_mains/c03_paired_seed3": {
+      "environment_source": "runs/R043_conjorder_mains/c03_paired_seed3/environment.txt",
+      "exit_status": 0,
+      "exit_status_source": "runs/R043_conjorder_mains/c03_paired_seed3/exit_status.txt",
+      "expected_groups": [
+        {
+          "arm": "fold",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "before",
+            "after",
+            "omit"
+          ],
+          "seed": 3,
+          "timed_evaluations_per_order": 60,
+          "warm_evaluations_per_order": 4
+        },
+        {
+          "arm": "fold",
+          "level": 2,
+          "option": 4,
+          "orders": [
+            "before",
+            "after",
+            "omit"
+          ],
+          "seed": 3,
+          "timed_evaluations_per_order": 60,
+          "warm_evaluations_per_order": 4
+        }
+      ],
+      "power_evidence": "system source-change log plus recorder start/end snapshots",
+      "quiet_host_requirement_met": false,
+      "recorded_check_failures": [],
+      "recorder_excerpt": [
+        {
+          "source_line": 42,
+          "text": "time 2026-12-04 11:31:25 -0500"
+        },
+        {
+          "source_line": 44,
+          "text": "11:31  up 30 days, 23:29, 8 users, load averages: 19.36 22.21 42.29"
+        },
+        {
+          "source_line": 46,
+          "text": "Now drawing from 'AC Power'"
+        },
+        {
+          "source_line": 73,
+          "text": "time 2026-12-04 11:34:12 -0500"
+        },
+        {
+          "source_line": 76,
+          "text": "11:34  up 30 days, 23:32, 8 users, load averages: 14.71 19.16 37.49"
+        },
+        {
+          "source_line": 78,
+          "text": "Now drawing from 'Battery Power'"
+        }
+      ],
+      "session": "S2",
+      "snapshots": {
+        "after": {
+          "load_averages": [
+            14.71,
+            19.16,
+            37.49
+          ],
+          "power_source": "Battery Power",
+          "time": "2026-12-04 11:34:12"
+        },
+        "before": {
+          "load_averages": [
+            19.36,
+            22.21,
+            42.29
+          ],
+          "power_source": "AC Power",
+          "time": "2026-12-04 11:31:25"
+        }
+      },
+      "stdout_source": "runs/R043_conjorder_mains/c03_paired_seed3/stdout.txt",
+      "time_zone": "America/Toronto (UTC-05:00 at these dates)"
+    },
+    "R044_conjorder_foldpar_mains/c01_correctness": {
+      "environment_source": "runs/R044_conjorder_foldpar_mains/c01_correctness/environment.txt",
+      "exit_status": 0,
+      "exit_status_source": "runs/R044_conjorder_foldpar_mains/c01_correctness/exit_status.txt",
+      "expected_groups": [
+        {
+          "arm": "fold",
+          "level": 7,
+          "option": 4,
+          "orders": [
+            "before",
+            "after",
+            "omit"
+          ],
+          "seed": 1,
+          "timed_evaluations_per_order": 2,
+          "warm_evaluations_per_order": 0
+        },
+        {
+          "arm": "fold",
+          "level": 2,
+          "option": 4,
+          "orders": [
+            "before",
+            "after",
+            "omit"
+          ],
+          "seed": 1,
+          "timed_evaluations_per_order": 2,
+          "warm_evaluations_per_order": 0
+        }
+      ],
+      "power_evidence": "system source-change log plus recorder start/end snapshots",
+      "quiet_host_requirement_met": false,
+      "recorded_check_failures": [],
+      "recorder_excerpt": [
+        {
+          "source_line": 42,
+          "text": "time 2026-12-04 12:18:10 -0500"
+        },
+        {
+          "source_line": 44,
+          "text": "12:18  up 31 days, 16 mins, 9 users, load averages: 32.42 24.46 22.18"
+        },
+        {
+          "source_line": 46,
+          "text": "Now drawing from 'AC Power'"
+        },
+        {
+          "source_line": 73,
+          "text": "time 2026-12-04 12:18:26 -0500"
+        },
+        {
+          "source_line": 76,
+          "text": "12:18  up 31 days, 16 mins, 9 users, load averages: 32.98 24.90 22.37"
+        },
+        {
+          "source_line": 78,
+          "text": "Now drawing from 'AC Power'"
+        }
+      ],
+      "session": "S2",
+      "snapshots": {
+        "after": {
+          "load_averages": [
+            32.98,
+            24.9,
+            22.37
+          ],
+          "power_source": "AC Power",
+          "time": "2026-12-04 12:18:26"
+        },
+        "before": {
+          "load_averages": [
+            32.42,
+            24.46,
+            22.18
+          ],
+          "power_source": "AC Power",
+          "time": "2026-12-04 12:18:10"
+        }
+      },
+      "stdout_source": "runs/R044_conjorder_foldpar_mains/c01_correctness/stdout.txt",
+      "time_zone": "America/Toronto (UTC-05:00 at these dates)"
+    },
+    "R044_conjorder_foldpar_mains/c04_foldpar": {
+      "environment_source": "runs/R044_conjorder_foldpar_mains/c04_foldpar/environment.txt",
+      "exit_status": 0,
+      "exit_status_source": "runs/R044_conjorder_foldpar_mains/c04_foldpar/exit_status.txt",
+      "expected_groups": [
+        {
+          "arm": "foldpar",
+          "level": 7,
+          "option": 384,
+          "orders": [
+            "before",
+            "after"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 60,
+          "warm_evaluations_per_order": 4
+        },
+        {
+          "arm": "foldpar",
+          "level": 2,
+          "option": 384,
+          "orders": [
+            "before",
+            "after"
+          ],
+          "seed": 2,
+          "timed_evaluations_per_order": 60,
+          "warm_evaluations_per_order": 4
+        }
+      ],
+      "power_evidence": "system source-change log plus recorder start/end snapshots",
+      "quiet_host_requirement_met": false,
+      "recorded_check_failures": [],
+      "recorder_excerpt": [
+        {
+          "source_line": 42,
+          "text": "time 2026-12-04 12:18:28 -0500"
+        },
+        {
+          "source_line": 44,
+          "text": "12:18  up 31 days, 16 mins, 9 users, load averages: 30.98 24.62 22.28"
+        },
+        {
+          "source_line": 46,
+          "text": "Now drawing from 'AC Power'"
+        },
+        {
+          "source_line": 73,
+          "text": "time 2026-12-04 12:19:30 -0500"
+        },
+        {
+          "source_line": 76,
+          "text": "12:19  up 31 days, 17 mins, 9 users, load averages: 43.89 29.34 24.19"
+        },
+        {
+          "source_line": 78,
+          "text": "Now drawing from 'AC Power'"
+        }
+      ],
+      "session": "S2",
+      "snapshots": {
+        "after": {
+          "load_averages": [
+            43.89,
+            29.34,
+            24.19
+          ],
+          "power_source": "AC Power",
+          "time": "2026-12-04 12:19:30"
+        },
+        "before": {
+          "load_averages": [
+            30.98,
+            24.62,
+            22.28
+          ],
+          "power_source": "AC Power",
+          "time": "2026-12-04 12:18:28"
+        }
+      },
+      "stdout_source": "runs/R044_conjorder_foldpar_mains/c04_foldpar/stdout.txt",
+      "time_zone": "America/Toronto (UTC-05:00 at these dates)"
+    }
+  }
+}

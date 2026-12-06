@@ -1,4 +1,4 @@
-name: Verify the ConvMNIST evidence
+name: Verify the rotation-key studies
 on: [push, pull_request, workflow_dispatch]
 
 permissions:
@@ -20,3 +20,7 @@ jobs:
         run: python3 studies/resnet20-upload/verify.py
       - name: Verify the 8-to-13 call threshold and register fixtures
         run: python3 studies/rotation-threshold/verify.py
+      - name: Replay CKKS folding and paired conjugation evidence
+        run: python3 studies/ckks-folding/verify.py --self-test
+      - name: Check the complex-plaintext bound counterexample
+        run: python3 studies/ckks-folding/math/check_complex_bound.py
